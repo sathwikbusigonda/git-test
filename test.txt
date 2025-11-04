@@ -1,1 +1,2 @@
 Hello GitHub!
+Added this line from VS Code
